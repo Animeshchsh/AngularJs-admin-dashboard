@@ -1,0 +1,51 @@
+{
+    "stats": {
+        "users": 1280,
+        "sales": 342,
+        "revenue": 45876,
+        "errors": 7,
+        "lineChartData": [
+            { "period": "2014-01", "users": 200, "sales": 40 },
+            { "period": "2014-02", "users": 320, "sales": 55 },
+            { "period": "2014-03", "users": 450, "sales": 70 },
+            { "period": "2014-04", "users": 580, "sales": 85 },
+            { "period": "2014-05", "users": 700, "sales": 95 },
+            { "period": "2014-06", "users": 820, "sales": 110 },
+            { "period": "2014-07", "users": 940, "sales": 125 },
+            { "period": "2014-08", "users": 1060, "sales": 135 },
+            { "period": "2014-09", "users": 1150, "sales": 145 },
+            { "period": "2014-10", "users": 1210, "sales": 155 },
+            { "period": "2014-11", "users": 1250, "sales": 160 },
+            { "period": "2014-12", "users": 1280, "sales": 170 }
+        ],
+        "donutChartData": [
+            { "label": "Web", "value": 55 },
+            { "label": "Mobile", "value": 30 },
+            { "label": "API", "value": 15 }
+        ]
+    },
+    "activities": [
+        {
+            "time": "2 mins ago",
+            "icon": "fa-user text-success",
+            "message": "New user registered: John Doe"
+        },
+        {
+            "time": "15 mins ago",
+            "icon": "fa-shopping-cart text-info",
+            "message": "Order #1024 completed"
+        },
+        {
+            "time": "30 mins ago",
+            "icon": "fa-exclamation-triangle text-danger",
+            "message": "High error rate detected on API"
+        },
+        {
+            "time": "1 hour ago",
+            "icon": "fa-envelope text-warning",
+            "message": "Weekly report email sent to admins"
+        }
+    ]
+}
+
+

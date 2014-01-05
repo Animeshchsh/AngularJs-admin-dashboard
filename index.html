@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html ng-app="adminApp">
+<head>
+    <meta charset="utf-8">
+    <title>Admin Dashboard 2014 - AngularJS</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 3.2.0 CSS -->
+    <link rel="stylesheet" href="bower_components/bootstrap/dist/css/bootstrap.min.css">
+    <!-- Font Awesome 4.x -->
+    <link rel="stylesheet" href="bower_components/font-awesome/css/font-awesome.min.css">
+    <!-- Morris.js CSS -->
+    <link rel="stylesheet" href="bower_components/morris.js/morris.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="sidebar-open">
+
+    <!-- Top Navbar -->
+    <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button"
+                        class="navbar-toggle"
+                        sidebar-toggle
+                        data-toggle="collapse">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="#/dashboard">
+                    <i class="fa fa-line-chart"></i> Admin Dashboard 2014
+                </a>
+            </div>
+            <ul class="nav navbar-nav navbar-right">
+                <li><a ui-sref="dashboard"><i class="fa fa-dashboard"></i> Dashboard</a></li>
+                <li><a ui-sref="users"><i class="fa fa-users"></i> Users</a></li>
+                <li><a ui-sref="reports"><i class="fa fa-bar-chart"></i> Reports</a></li>
+                <li><a ui-sref="settings"><i class="fa fa-cog"></i> Settings</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div id="wrapper" class="container-fluid">
+        <!-- Sidebar -->
+        <div class="sidebar" ng-class="{ 'sidebar-collapsed': !sidebar.isOpen }">
+            <ul class="nav nav-pills nav-stacked">
+                <li ui-sref-active="active"><a ui-sref="dashboard"><i class="fa fa-dashboard"></i> Dashboard</a></li>
+                <li ui-sref-active="active"><a ui-sref="users"><i class="fa fa-users"></i> Users</a></li>
+                <li ui-sref-active="active"><a ui-sref="reports"><i class="fa fa-bar-chart"></i> Reports</a></li>
+                <li ui-sref-active="active"><a ui-sref="settings"><i class="fa fa-cog"></i> Settings</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content" ng-class="{ 'expanded': !sidebar.isOpen }">
+            <div ui-view></div>
+        </div>
+    </div>
+
+    <!-- jQuery 1.11.x -->
+    <script src="bower_components/jquery/dist/jquery.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
+    <!-- AngularJS 1.3.x -->
+    <script src="bower_components/angular/angular.min.js"></script>
+    <!-- Angular UI Router 0.2.x -->
+    <script src="bower_components/angular-ui-router/release/angular-ui-router.min.js"></script>
+    <!-- Raphael & Morris.js -->
+    <script src="bower_components/raphael/raphael-min.js"></script>
+    <script src="bower_components/morris.js/morris.min.js"></script>
+
+    <!-- App Scripts -->
+    <script src="js/helpers.js"></script>
+    <script src="app/app.js"></script>
+    <script src="app/routes.js"></script>
+    <script src="app/services/userService.js"></script>
+    <script src="app/services/reportService.js"></script>
+    <script src="app/directives/sidebarToggle.js"></script>
+    <script src="app/controllers/dashboardController.js"></script>
+    <script src="app/controllers/usersController.js"></script>
+    <script src="app/controllers/reportsController.js"></script>
+    <script src="app/controllers/settingsController.js"></script>
+</body>
+</html>
+
+

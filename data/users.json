@@ -1,0 +1,39 @@
+[
+    {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice.johnson@example.com",
+        "role": "Admin",
+        "joined": "2014-01-12T00:00:00Z"
+    },
+    {
+        "id": 2,
+        "name": "Bob Smith",
+        "email": "bob.smith@example.com",
+        "role": "Manager",
+        "joined": "2014-02-05T00:00:00Z"
+    },
+    {
+        "id": 3,
+        "name": "Carol Williams",
+        "email": "carol.williams@example.com",
+        "role": "User",
+        "joined": "2014-03-20T00:00:00Z"
+    },
+    {
+        "id": 4,
+        "name": "David Brown",
+        "email": "david.brown@example.com",
+        "role": "User",
+        "joined": "2014-04-11T00:00:00Z"
+    },
+    {
+        "id": 5,
+        "name": "Eve Thompson",
+        "email": "eve.thompson@example.com",
+        "role": "Guest",
+        "joined": "2014-05-01T00:00:00Z"
+    }
+]
+
+
