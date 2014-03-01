@@ -1,0 +1,106 @@
+<div class="page-header">
+    <h1><i class="fa fa-dashboard"></i> Dashboard</h1>
+</div>
+
+<div ng-show="loading" class="alert alert-info">
+    Loading dashboard data...
+</div>
+<div ng-show="error" class="alert alert-danger">
+    {{error}}
+</div>
+
+<div ng-hide="loading || error">
+    <div class="row">
+        <div class="col-sm-3">
+            <div class="panel panel-primary">
+                <div class="panel-heading">
+                    <i class="fa fa-users"></i> Users
+                </div>
+                <div class="panel-body stat-card">
+                    <h2>{{stats.users}}</h2>
+                    <p>Total registered users</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-3">
+            <div class="panel panel-success">
+                <div class="panel-heading">
+                    <i class="fa fa-shopping-cart"></i> Sales
+                </div>
+                <div class="panel-body stat-card">
+                    <h2>{{stats.sales}}</h2>
+                    <p>Sales this month</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-3">
+            <div class="panel panel-info">
+                <div class="panel-heading">
+                    <i class="fa fa-dollar"></i> Revenue
+                </div>
+                <div class="panel-body stat-card">
+                    <h2>{{stats.revenue | currency}}</h2>
+                    <p>Monthly revenue</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-3">
+            <div class="panel panel-danger">
+                <div class="panel-heading">
+                    <i class="fa fa-exclamation-triangle"></i> Errors
+                </div>
+                <div class="panel-body stat-card">
+                    <h2>{{stats.errors}}</h2>
+                    <p>System errors today</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row dashboard-charts">
+        <div class="col-md-8">
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <i class="fa fa-line-chart"></i> Traffic &amp; Sales
+                </div>
+                <div class="panel-body">
+                    <div id="dashboard-line-chart" style="height: 250px;"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <i class="fa fa-pie-chart"></i> Signups Breakdown
+                </div>
+                <div class="panel-body">
+                    <div id="dashboard-donut-chart" style="height: 250px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row dashboard-activity">
+        <div class="col-md-12">
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <i class="fa fa-clock-o"></i> Recent Activity
+                </div>
+                <div class="panel-body">
+                    <ul class="list-group">
+                        <li class="list-group-item" ng-repeat="activity in activities">
+                            <span class="badge">{{activity.time}}</span>
+                            <i class="fa" ng-class="activity.icon"></i>
+                            {{activity.message}}
+                        </li>
+                        <li class="list-group-item" ng-show="!activities.length">
+                            No recent activity.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
