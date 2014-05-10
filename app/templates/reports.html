@@ -1,0 +1,75 @@
+<div class="page-header">
+    <h1><i class="fa fa-bar-chart"></i> Reports</h1>
+</div>
+
+<div class="row">
+    <div class="col-sm-6">
+        <div class="form-group">
+            <label>From</label>
+            <input type="date"
+                   class="form-control"
+                   ng-model="dateRange.from">
+        </div>
+    </div>
+    <div class="col-sm-6">
+        <div class="form-group">
+            <label>To</label>
+            <input type="date"
+                   class="form-control"
+                   ng-model="dateRange.to">
+        </div>
+    </div>
+</div>
+
+<div class="form-group">
+    <button class="btn btn-primary" ng-click="reloadReports()">
+        <i class="fa fa-refresh"></i> Refresh
+    </button>
+</div>
+
+<div ng-show="loading" class="alert alert-info">
+    Loading reports...
+</div>
+<div ng-show="error" class="alert alert-danger">
+    {{error}}
+</div>
+
+<div ng-hide="loading || error">
+    <div class="row">
+        <div class="col-md-8">
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <i class="fa fa-line-chart"></i> Revenue vs Expenses
+                </div>
+                <div class="panel-body">
+                    <div id="reports-line-chart" style="height: 250px;"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <i class="fa fa-pie-chart"></i> Revenue Breakdown
+                </div>
+                <div class="panel-body">
+                    <div id="reports-donut-chart" style="height: 250px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row reports-bottom-row">
+        <div class="col-md-12">
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <i class="fa fa-bar-chart"></i> Monthly Orders
+                </div>
+                <div class="panel-body">
+                    <div id="reports-bar-chart" style="height: 250px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
