@@ -140,4 +140,12 @@ project/
 
 This codebase intentionally mirrors typical 2014 AngularJS enterprise practices: no ES6 modules, no Webpack, no TypeScript, and a Grunt + Bower toolchain.
 
+### Screenshots
+
+- Dashboard: `screenshots/dashboard.png` (placeholder)
+- Users: `screenshots/users.png` (placeholder)
+- Reports: `screenshots/reports.png` (placeholder)
+
+Add screenshots by placing images in a top-level `screenshots/` folder and updating the paths above.
+
 
