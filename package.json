@@ -1,6 +1,7 @@
 {
   "name": "angularjs-admin-dashboard-2014",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "keywords": ["angularjs","admin","dashboard","2014"],
   "description": "Classic 2014 AngularJS Admin Dashboard SPA",
   "main": "index.html",
   "scripts": {
